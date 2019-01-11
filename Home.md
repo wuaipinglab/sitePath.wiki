@@ -25,3 +25,5 @@ To compile the C++ code, some tools are need:
 * For windows, [Rtools](https://cran.r-project.org/bin/windows/Rtools/) (There might be no compatible Rtools for a newly released R, in which case an [older R  version](https://cran.r-project.org/bin/windows/base/old/) is required).
 * For mac, **Xcode**.
 * For ubuntu/debian, `build-essential` package.
+# Tutorial
+[Here](https://wuaipinglab.github.io/sitePath/) is the tutorial on using sitePath
