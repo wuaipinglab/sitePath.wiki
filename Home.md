@@ -6,7 +6,7 @@ You need [R](https://cran.r-project.org/) to use sitePath.
 ### Dependency packages
 First of all, install the dependencies.
 ```r
-install.packages(c("ape", "seqinr"))
+install.packages(c("ape", "seqinr", "Rcpp"))
 ```
 And then try the following three ways to install sitePath.
 ### Install from binary
@@ -21,7 +21,7 @@ To install the package from GitHub, you'll need to install `devtools`, which can
 install.packages("devtools")
 devtools::install_github("wuaipinglab/sitePath")
 ```
-To compile the C++ code, some tools are need:
+To compile the C++ code, some tools are needed:
 * For windows, [Rtools](https://cran.r-project.org/bin/windows/Rtools/) (There might be no compatible Rtools for a newly released R, in which case an [older R  version](https://cran.r-project.org/bin/windows/base/old/) is required).
 * For mac, **Xcode**.
 * For ubuntu/debian, `build-essential` package.
