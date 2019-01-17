@@ -11,15 +11,16 @@ install.packages(c("ape", "seqinr", "Rcpp"))
 And then try the following three ways to install sitePath.
 
 ### Install from GitHub
-To install the package from GitHub, you'll need to install `devtools` first:
+Part of sitePath is written in C++. Depending on your platform, the extra tool is needed for compiling the C++ code. Please install the extra tool or **the installation may fail**:
+* For windows, [Rtools](https://cran.r-project.org/bin/windows/Rtools/).
+* For Mac, **Xcode command line tools** or [tools](https://cran.r-project.org/bin/macosx/tools/) provided by CRAN.
+* For Ubuntu/Debian, `r-devel` or `r-base-dev` package from the apt repository.
+
+To install the package from GitHub, you'll need to install `devtools` R package:
 ```r
 install.packages("devtools")
 devtools::install_github("wuaipinglab/sitePath")
 ```
-Part of sitePath is written in C++. Depending on you platform, extra tool is needed for compiling the C++ code. Please install the extra tool or the installation may fail:
-* For windows, [Rtools](https://cran.r-project.org/bin/windows/Rtools/).
-* For mac, **Xcode command line tools** or [tools](https://cran.r-project.org/bin/macosx/tools/) provided by CRAN.
-* For ubuntu/debian, `r-devel` or `r-base-dev` package from the apt repository.
 
 ### Install from source
 This will usually work on the Unix-like system, and again you need the extra tool to compile the C++ code.
