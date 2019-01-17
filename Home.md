@@ -18,7 +18,7 @@ devtools::install_github("wuaipinglab/sitePath")
 ```
 Part of sitePath is written in C++. Depending on you platform, extra tool is needed for compiling the C++ code. Please install the extra tool or the installation may fail:
 * For windows, [Rtools](https://cran.r-project.org/bin/windows/Rtools/).
-* For mac, **Xcode command line tools**.
+* For mac, **Xcode command line tools** or [tools](https://cran.r-project.org/bin/macosx/tools/) provided by CRAN.
 * For ubuntu/debian, `r-devel` or `r-base-dev` package from the apt repository.
 
 ### Install from source
@@ -29,7 +29,7 @@ Go to the [release page](https://github.com/wuaipinglab/sitePath/releases), scro
 
 
 ### Install from binary
-This is the last assortment. We do not recommend installing from binary as the pre-build package is platform-dependent. In this case, you may not need the extra tool to compile the C++ code.
+This is the last assortment. We do not recommend installing from binary as the pre-build package is platform-dependent. In this case, you may not need the extra tool to compile the C++ code but make sure you're using 64-bit R.
 
 Go to the [release page](https://github.com/wuaipinglab/sitePath/releases) and download the binary package according to your platform and R version. Use `install.packages(path_to_binary_package, repos = NULL)` to finish the installation. On windows, you may want to change the file name to **sitePath_x.x.x.zip** (x.x.x is the version number).
 
