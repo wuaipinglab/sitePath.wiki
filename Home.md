@@ -42,11 +42,11 @@ library(sitePath)
 Read tree file and alignment file
 ```r
 tree <- ape::read.tree(path_to_tree_file)
-align <- seqinr::read.alignment(path_to_alignment_file, file_format)
+tree <- addMSA(tree, path_to_alignment_file, format_of_alignment_file)
 ```
 Resolve phylogenetic lineages
 ```r
-paths <- sitePath(tree, align, similarity_threshold)
+paths <- lineagePath(tree)
 ```
 Predict fixation sites
 ```r
