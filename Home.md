@@ -25,14 +25,7 @@ devtools::install_github("wuaipinglab/sitePath")
 ### Install from source
 This will usually work on the Unix-like system, and again you need the extra tool to compile the C++ code.
 
-Go to the [release page](https://github.com/wuaipinglab/sitePath/releases), scroll down to find a file named '**Source code** (tar.gz)'. Download the file and use `install.packages(path_to_source_code, repos = NULL)` to finish the installation. 
-
-
-
-### Install from binary
-This is the last assortment. We do not recommend installing from binary as the pre-build package is platform-dependent. In this case, you may not need the extra tool to compile the C++ code but make sure you're using 64-bit R.
-
-Go to the [release page](https://github.com/wuaipinglab/sitePath/releases) and download the binary package according to your platform and R version. Use `install.packages(path_to_binary_package, repos = NULL)` to finish the installation. On windows, you may want to change the file name to **sitePath_x.x.x.zip** (x.x.x is the version number).
+Go to the [release page](https://github.com/wuaipinglab/sitePath/releases), scroll down to find a file named '**Source code** (tar.gz)'. Download the file and use `install.packages(path_to_source_code, repos = NULL)` to finish the installation.
 
 # Tutorial
 First, load the libraries
