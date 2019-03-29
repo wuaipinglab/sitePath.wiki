@@ -19,7 +19,7 @@ Part of sitePath is written in C++. Depending on your platform, the extra tool i
 To install the package from GitHub, you'll need to install `devtools` R package:
 ```r
 install.packages("devtools")
-devtools::install_github("wuaipinglab/sitePath")
+devtools::install_github("wuaipinglab/sitePath", ref = "pre-release")
 ```
 
 ### Install from source
