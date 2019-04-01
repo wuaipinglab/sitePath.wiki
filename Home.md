@@ -3,21 +3,25 @@ Welcome to the sitePath wiki!
 # Installation
 
 You need [R programming language](https://cran.r-project.org/) to use sitePath.
-### Dependency packages
-First of all, install the dependencies.
-```r
-install.packages(c("ape", "seqinr", "Rcpp"))
-```
-And then try the following two ways to install sitePath.
+### Dependencies
+Some dependencies are required before installation.
 
-### External dependency
-Depending on your platform, the external tool is needed for compiling the C++ code. Please make sure the external tool are installed accordingly or **the installation definitely will fail**:
+#### 1. External tool
+Please make sure the external tool is installed accordingly or **the installation will fail definitely**:
 * For windows, [Rtools](https://cran.r-project.org/bin/windows/Rtools/).
 * For Mac, **Xcode command line tools** or [tools](https://cran.r-project.org/bin/macosx/tools/) provided by CRAN.
 * For Ubuntu/Debian, `r-devel` or `r-base-dev` package from the apt repository.
 
-### Install from source
-Go to the [release page](https://github.com/wuaipinglab/sitePath/releases), scroll down to find the file named '**Source code** (tar.gz)'. Download the file and use `install.packages(path_to_source_code, repos = NULL)` to finish the installation.
+#### 2. R packages
+You can install the dependency R packages manually using the code below if R doesn't automatically install them for you.
+```r
+install.packages(c("ape", "seqinr", "Rcpp"))
+```
+### Install from source code
+Go to the [release page](https://github.com/wuaipinglab/sitePath/releases), scroll down to find the file named '**Source code** (tar.gz)'. Download the file and save the file to `path_to_source_code` and use the code below to finish the installtion.
+```r
+install.packages(path_to_source_code, repos = NULL)
+```
 
 ### Install from GitHub
 To install the package from GitHub, you'll need to install `devtools` R package:
